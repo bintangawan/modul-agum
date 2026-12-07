@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+body { margin: auto; width: min(92%, 1000px); color: #203c38; background: #f8f6ed; font: 17px/1.5 system-ui, sans-serif; }
+header, nav, .profil, .kartu { display: flex; gap: 1rem; }
+header { justify-content: space-between; align-items: center; padding: 1rem 0; border-bottom: 1px solid #9cb3a5; }
+nav { align-items: center; flex-wrap: wrap; }
+a { color: inherit; }
+.aksi { background: #235b50; color: white; padding: .5rem .8rem; border-radius: .4rem; }
+a:hover, a:focus-visible { outline: 2px solid #ac623f; outline-offset: 3px; }
+.profil { align-items: center; padding: 2rem 0; }
+.profil > div { flex: 2 1 22rem; }
+figure { flex: 1 1 13rem; margin: 0; }
+img { display: block; width: 100%; height: 200px; object-fit: cover; border-radius: 1rem; }
+h1 { font: bold clamp(2rem, 5vw, 4rem)/1.1 Georgia, serif; margin: .25em 0; }
+.kartu { flex-wrap: wrap; }
+article { flex: 1 1 15rem; background: #e2ece2; padding: 1rem; border-radius: .6rem; }
+article h3 { margin: 0; }
+footer { margin: 2rem 0; }
+@media (max-width: 768px) {
+  .profil { flex-direction: column; align-items: stretch; }
+  .profil > div, figure { flex: auto; }
+  /* Potret tetap sejajar dengan tepi awal paragraf. */
+  figure { align-self: flex-start; width: min(100%, 22rem); }
+  header { flex-wrap: wrap; }
+}
