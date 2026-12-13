@@ -1,14 +1,14 @@
 :root {
-  --primary: #9f2340;
-  --primary-dark: #77152b;
-  --ink: #39242a;
-  --muted: #755e65;
+  --primary: #8a512c;
+  --primary-dark: #63391f;
+  --ink: #382a23;
+  --muted: #716053;
   --surface: #ffffff;
   --page: hsl(160, 18%, 96%);
-  --border: #eddce0;
-  --soft: #faeef1;
-  --header: #531522;
-  --focus: #eba2b3;
+  --border: #efdfd3;
+  --soft: #fbf0e6;
+  --header: #4b3021;
+  --focus: #e9b787;
 }
 
 * {
@@ -71,7 +71,7 @@ textarea:focus-visible,
 }
 
 .hero-copy .eyebrow {
-  color: #ffd1dc;
+  color: #fce0c4;
 }
 
 h1,
@@ -104,7 +104,7 @@ p {
 
 .tagline {
   margin: 0;
-  color: #f5dce2;
+  color: #f1e2d3;
   font-style: italic;
   opacity: 0.92;
 }
@@ -267,17 +267,17 @@ a[target="_blank"] {
   padding: 7px 12px;
   border: 1px solid var(--border);
   border-radius: 999px;
-  background: #fff8f9;
+  background: #fff9f3;
 }
 
 .skills li:first-child {
-  border-color: #e6b2bd;
+  border-color: #e6c0a1;
   background: var(--soft);
   font-weight: 700;
 }
 
 .skills li:nth-child(even) {
-  background-color: rgb(252, 240, 243);
+  background-color: rgb(251, 242, 231);
 }
 
 .target-list {
@@ -317,7 +317,7 @@ th {
 }
 
 tbody tr:nth-child(even) {
-  background: rgb(255, 249, 250);
+  background: rgb(255, 250, 244);
 }
 
 tbody tr:last-child td,
@@ -332,7 +332,7 @@ tfoot td {
 
 .experience-item {
   padding: 2px 0 10px 16px;
-  border-left: 3px solid #e6b2bd;
+  border-left: 3px solid #e6c0a1;
 }
 
 .experience-item + .experience-item {
@@ -399,7 +399,7 @@ textarea {
   width: 100%;
   min-width: 0;
   padding: 10px 12px;
-  border: 1px solid #cbb0b6;
+  border: 1px solid #cbb5a4;
   border-radius: 8px;
   background: #ffffff;
   color: var(--ink);
@@ -408,7 +408,7 @@ textarea {
 }
 
 input[type="email"] {
-  border-color: #bd8793;
+  border-color: #bb916f;
 }
 
 input:focus,

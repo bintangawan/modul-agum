@@ -1,11 +1,11 @@
 :root {
   color-scheme: light;
-  --text: #391d27;
-  --muted: #6a4c53;
-  --accent: #a62843;
-  --accent-hover: #7e172d;
-  --border: #efd6dc;
-  --surface: #fdf0f3;
+  --text: #38261c;
+  --muted: #6f5546;
+  --accent: #93562f;
+  --accent-hover: #703c20;
+  --border: #ebd8ca;
+  --surface: #fcf2e8;
   font-family: system-ui, sans-serif;
 }
 

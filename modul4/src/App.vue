@@ -3,7 +3,7 @@ import { computed, reactive, ref, watch } from 'vue'
 import TaskForm from './components/TaskForm.vue'
 import TaskList from './components/TaskList.vue'
 
-const kunci = 'dafa.taskflow.v1'
+const kunci = 'farhan.taskflow.v1'
 function bacaTugas() {
   try {
     const data = JSON.parse(localStorage.getItem(kunci))
@@ -46,7 +46,7 @@ function hapus(id) {
 
 <template>
   <main>
-    <header><p>DAFA IKHWANU SHAFA · IK-5</p><h1>TaskFlow</h1></header>
+    <header><p>FARHAN · IK-5</p><h1>TaskFlow</h1></header>
     <div class="progres">
       <p aria-live="polite">Progres: {{ progres }}% · {{ selesai }} dari {{ tugas.length }} selesai</p>
       <progress :value="progres" max="100" aria-label="Progres penyelesaian tugas"></progress>
