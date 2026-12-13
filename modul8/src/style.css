@@ -4,7 +4,7 @@
   background: #f4f6fa;
   --muted: #58657a;
   --line: #dce2ec;
-  --blue: #214aba;
+  --blue: #11675c;
   --red: #a1273a;
 }
 * { box-sizing: border-box; }
@@ -13,7 +13,7 @@ a { color: var(--blue); text-underline-offset: .2em; }
 button, input, select { font: inherit; }
 :focus-visible { outline: 3px solid #6489ff; outline-offset: 3px; }
 .workspace { min-height: 100vh; display: grid; grid-template-columns: 15rem minmax(0, 1fr); }
-.sidebar { background: #17233e; color: #fff; display: flex; flex-direction: column; gap: 2.75rem; padding: 1.8rem 1.25rem; }
+.sidebar { background: #123831; color: #fff; display: flex; flex-direction: column; gap: 2.75rem; padding: 1.8rem 1.25rem; }
 .brand { display: flex; align-items: center; gap: .65rem; color: inherit; font-weight: 750; text-decoration: none; font-size: 1.17rem; }
 .mark { display: grid; place-items: center; width: 2.3rem; height: 2.3rem; border-radius: .6rem; background: #c6d4ff; color: #172d70; }
 nav { display: grid; gap: .4rem; }

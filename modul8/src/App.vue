@@ -27,7 +27,7 @@ onMounted(async () => {
         <RouterLink to="/users" :class="{ current: current === '/users' }">Pengguna</RouterLink>
         <RouterLink to="/tasks" :class="{ current: current === '/tasks' }">Tugas</RouterLink>
       </nav>
-      <p class="identity">Agum Wicaksana</p>
+      <p class="identity">Dafa Ikhwanu Shafa</p>
     </header>
     <main class="main">
       <div class="topbar">
