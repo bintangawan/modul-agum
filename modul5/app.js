@@ -38,7 +38,7 @@ app.post('/register', async (req, res) => {
   }
   const hash = await bcrypt.hash(password, 10);
   const { rows } = await db.query(
-    'INSERT INTO users(name, email, password_hash) VALUES($1, $2, $3) ' +
+    'INSERT INTO public.users(name, email, password_hash) VALUES($1, $2, $3) ' +
     'RETURNING id, name, email, created_at', [cleanName, cleanEmail, hash]
   );
   const user = rows[0];
@@ -52,7 +52,7 @@ app.post('/login', async (req, res) => {
     return res.status(400).json({ message: 'Email dan kata sandi wajib diisi' });
   }
   const { rows } = await db.query(
-    'SELECT id, name, email, password_hash FROM users WHERE email = $1',
+    'SELECT id, name, email, password_hash FROM public.users WHERE email = $1',
     [email.trim().toLowerCase()]
   );
   const account = rows[0];
@@ -65,7 +65,7 @@ app.post('/login', async (req, res) => {
 });
 
 app.get('/users', authenticate, async (req, res) => {
-  const { rows } = await db.query('SELECT id, name, email, created_at FROM users ORDER BY id');
+  const { rows } = await db.query('SELECT id, name, email, created_at FROM public.users ORDER BY id');
   res.json({ currentUser: req.user, users: rows });
 });
 

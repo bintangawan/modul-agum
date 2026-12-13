@@ -13,3 +13,22 @@ ul { padding: 0; }
 li { justify-content: space-between; padding: .65rem 0; border-bottom: 1px solid #ccd7cf; }
 li label { overflow-wrap: anywhere; }
 .selesai { text-decoration: line-through; color: #55695f; }
+
+.progres { margin-bottom: 1.25rem; }
+
+.progres progress {
+  display: block;
+  width: 100%;
+  margin-bottom: .75rem;
+  accent-color: #235b50;
+}
+
+.nama-tugas { min-width: 0; }
+.aksi-tugas { display: flex; gap: .4rem; flex-shrink: 0; }
+.editor { width: 100%; }
+
+@media (max-width: 450px) {
+  main { padding: 1rem; }
+  li, .editor { flex-wrap: wrap; }
+  .editor input { flex-basis: 100%; }
+}

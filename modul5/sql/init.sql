@@ -1,7 +1,11 @@
-CREATE TABLE IF NOT EXISTS users (
+CREATE TABLE IF NOT EXISTS public.users (
   id SERIAL PRIMARY KEY,
   name VARCHAR(100) NOT NULL,
   email VARCHAR(150) UNIQUE NOT NULL,
   password_hash VARCHAR(200) NOT NULL,
   created_at TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
+
+GRANT USAGE ON SCHEMA public TO express_user;
+GRANT SELECT, INSERT ON TABLE public.users TO express_user;
+GRANT USAGE ON SEQUENCE public.users_id_seq TO express_user;
