@@ -46,7 +46,7 @@ function hapus(id) {
 
 <template>
   <main>
-    <header><p>FARHAN · IK-5</p><h1>TaskFlow</h1></header>
+    <header><p>MHD FARHAN ADITIYA · IK-5</p><h1>TaskFlow</h1></header>
     <div class="progres">
       <p aria-live="polite">Progres: {{ progres }}% · {{ selesai }} dari {{ tugas.length }} selesai</p>
       <progress :value="progres" max="100" aria-label="Progres penyelesaian tugas"></progress>

@@ -1,14 +1,14 @@
 :root {
-  --primary: #8a512c;
-  --primary-dark: #63391f;
-  --ink: #382a23;
-  --muted: #716053;
+  --primary: #17489f;
+  --primary-dark: #103472;
+  --ink: #1e293d;
+  --muted: #4c5c78;
   --surface: #ffffff;
   --page: hsl(160, 18%, 96%);
-  --border: #efdfd3;
-  --soft: #fbf0e6;
-  --header: #4b3021;
-  --focus: #e9b787;
+  --border: #cddbf5;
+  --soft: #e4edfd;
+  --header: #182e54;
+  --focus: #7aa7f6;
 }
 
 * {
@@ -71,7 +71,7 @@ textarea:focus-visible,
 }
 
 .hero-copy .eyebrow {
-  color: #fce0c4;
+  color: #c5d9fb;
 }
 
 h1,
@@ -104,7 +104,7 @@ p {
 
 .tagline {
   margin: 0;
-  color: #f1e2d3;
+  color: #ccdcf8;
   font-style: italic;
   opacity: 0.92;
 }
@@ -267,11 +267,11 @@ a[target="_blank"] {
   padding: 7px 12px;
   border: 1px solid var(--border);
   border-radius: 999px;
-  background: #fff9f3;
+  background: #f4f8fe;
 }
 
 .skills li:first-child {
-  border-color: #e6c0a1;
+  border-color: #91b6f6;
   background: var(--soft);
   font-weight: 700;
 }
@@ -332,7 +332,7 @@ tfoot td {
 
 .experience-item {
   padding: 2px 0 10px 16px;
-  border-left: 3px solid #e6c0a1;
+  border-left: 3px solid #91b6f6;
 }
 
 .experience-item + .experience-item {
@@ -399,7 +399,7 @@ textarea {
   width: 100%;
   min-width: 0;
   padding: 10px 12px;
-  border: 1px solid #cbb5a4;
+  border: 1px solid #9bb0d4;
   border-radius: 8px;
   background: #ffffff;
   color: var(--ink);
@@ -408,7 +408,7 @@ textarea {
 }
 
 input[type="email"] {
-  border-color: #bb916f;
+  border-color: #5e86cc;
 }
 
 input:focus,

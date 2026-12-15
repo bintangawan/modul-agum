@@ -1,18 +1,18 @@
 * { box-sizing: border-box; }
-body { margin: 0; padding: 2rem 1rem; background: #f8ede2; color: #422d20; font: 17px/1.5 system-ui, sans-serif; }
-main { max-width: 40rem; margin: auto; padding: 1.5rem; background: white; border-top: .4rem solid #8a512c; }
+body { margin: 0; padding: 2rem 1rem; background: #dde9fd; color: #182a4a; font: 17px/1.5 system-ui, sans-serif; }
+main { max-width: 40rem; margin: auto; padding: 1.5rem; background: white; border-top: .4rem solid #17489f; }
 header p { letter-spacing: .12em; font-size: .8rem; }
 h1 { font: bold 3rem Georgia, serif; margin: .3em 0; }
 .baris, nav, li { display: flex; gap: .5rem; align-items: center; }
 .baris input { flex: 1; min-width: 0; }
 input, button { font: inherit; padding: .35rem .65rem; }
-button { background: #f7ebdf; border: 1px solid #b78b68; border-radius: .3rem; cursor: pointer; }
-button[aria-pressed="true"], form button { background: #8a512c; color: white; }
+button { background: #dae6fc; border: 1px solid #5680c9; border-radius: .3rem; cursor: pointer; }
+button[aria-pressed="true"], form button { background: #17489f; color: white; }
 button:disabled { opacity: .6; }
 ul { padding: 0; }
-li { justify-content: space-between; padding: .65rem 0; border-bottom: 1px solid #ead9c8; }
+li { justify-content: space-between; padding: .65rem 0; border-bottom: 1px solid #c0d2f2; }
 li label { overflow-wrap: anywhere; }
-.selesai { text-decoration: line-through; color: #765d4c; }
+.selesai { text-decoration: line-through; color: #43597f; }
 
 .progres { margin-bottom: 1.25rem; }
 
@@ -20,7 +20,7 @@ li label { overflow-wrap: anywhere; }
   display: block;
   width: 100%;
   margin-bottom: .75rem;
-  accent-color: #8a512c;
+  accent-color: #17489f;
 }
 
 .nama-tugas { min-width: 0; }
