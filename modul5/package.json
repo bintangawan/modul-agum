@@ -1,5 +1,5 @@
 {
-  "name": "modul5-express-auth",
+  "name": "modul5-express-auth-dafa",
   "version": "1.0.0",
   "private": true,
   "scripts": {"start": "node app.js", "dev": "nodemon app.js"},
