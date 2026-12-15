@@ -22,7 +22,7 @@ onMounted(async () => {
 <template>
   <div class="workspace">
     <header class="sidebar">
-      <RouterLink class="brand" to="/users"><span class="mark" aria-hidden="true">A</span> Ruang Tugas</RouterLink>
+      <RouterLink class="brand" to="/users"><span class="mark" aria-hidden="true">D</span> Ruang Tugas</RouterLink>
       <nav aria-label="Navigasi utama">
         <RouterLink to="/users" :class="{ current: current === '/users' }">Pengguna</RouterLink>
         <RouterLink to="/tasks" :class="{ current: current === '/tasks' }">Tugas</RouterLink>
